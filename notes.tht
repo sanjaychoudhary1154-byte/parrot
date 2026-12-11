@@ -1,0 +1,14 @@
+div = yek contenar tage hai, 
+     div is a rectengural box and thare has wigth and zero hight,
+     so hame is karan ye dikhai ni det hai
+     div ka koi color ni hota hi isiliye wigth or hight de do 
+     agar hamne div ke undar koi bhi element banaya or div ki higth by difoult zero hai 
+     to div apne andar bali element ka hight or wigth le lega.
+     agar hame yek div olredy creat kiya hai or agar ham yek or div creat karengene to bo pehle wale div ke neeche aayega 
+
+agar hame kisi bhi div ke upper koi bhi elemen dikhana ho to us element ko ham us div ke undar code karenge
+
+
+margin - jis bhi element ko hame uske jsgsh se hame move karana ho ya space dena ho to ham margin usi element ko denge
+padding - 1.ham padding hamesha parent div ko hi dete hai .
+          2.agar hamne parent ko padding diya to bo parent apne children ko undar ki or dhakelega.
